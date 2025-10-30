@@ -9,12 +9,12 @@ import com.google.cloud.spring.data.datastore.core.DatastoreTemplate;
 import com.google.cloud.spring.data.datastore.repository.config.EnableDatastoreRepositories;
 
 @SpringBootTest
-//@ContextConfiguration(classes=TestConfig.class)
+@ContextConfiguration(classes=TestConfig.class)
 class DemoApplicationTests {
 
 	@Autowired
-//	private ThingRepository repo;
-	private DatastoreTemplate tmpl;
+	private ThingRepository repo;
+//	private DatastoreTemplate tmpl;
 
 	@Test
 	void contextLoads() {
