@@ -9,8 +9,10 @@ import org.springframework.test.context.ContextConfiguration;
 @ContextConfiguration(classes=TestConfig.class)
 class DemoApplicationTests {
 
+	@Autowired
+	private ThingRepository repo;
+
 	@Test
 	void contextLoads() {
 	}
-
 }
